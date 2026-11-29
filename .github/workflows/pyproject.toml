@@ -1,5 +1,5 @@
 [project]
-name = "Gestor de Ventas"
+name = "gestor-de-ventas"
 version = "0.1.0"
 dependencies = [
     "flet",
