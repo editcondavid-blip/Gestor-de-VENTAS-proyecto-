@@ -1,5 +1,5 @@
 [project]
-name = "apk-para-descargar-videos"
+name = "Gestor de Ventas"
 version = "0.1.0"
 dependencies = [
     "flet",
